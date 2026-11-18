@@ -12,6 +12,10 @@
 
 Wenwen Yuan, Yan Shao, Dong Zhao, Bin Zhang. "Correlation analysis of lipid accumulation index, triglyceride-glucose index and H-type hypertension and coronary artery disease". *PeerJ* 11:e16069 (2023). DOI: [10.7717/peerj.16069](https://doi.org/10.7717/peerj.16069). Europe PMC: [PMC10506588](https://europepmc.org/article/PMC/PMC10506588).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `peerj-11-16069-s001.xlsx` has two data sheets, `non-H-type` (73 rows) and `H-type` (113 rows), with 19 columns: `Num`, four categorical columns (gender, smoking, stenosed vessels, degree of stenosis) and 14 numeric ones (age, BMI, blood pressures, laboratory values, Gensini score, LAP, TyG). They are transcribed in `non-H-type.csv` and `H-type.csv`. What the paper says:
@@ -198,7 +202,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Additional Information and Declarations, Funding). "The authors received no funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
